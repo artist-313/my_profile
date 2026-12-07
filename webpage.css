@@ -1,0 +1,29 @@
+#centre{
+    text-align: center;
+    color:brown;
+    
+
+}
+img{
+    border-radius: 210pc;
+    
+}
+/* #a{
+    color:aqua;
+    font: outline;
+} */
+
+#para5{
+    background-color:azure;
+    font-size: medium;
+}
+
+a{
+    color: red;
+}
+
+body{
+    border: 2px solid;
+    background-image:linear-gradient(to right,rgb(47, 37, 129),rgb(31, 103, 210),white);
+}
+
